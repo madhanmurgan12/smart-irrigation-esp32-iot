@@ -1,0 +1,4 @@
+firmware/**/secrets.h
+*.log
+.DS_Store
+Thumbs.db
